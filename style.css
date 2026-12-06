@@ -1,0 +1,139 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  scroll-behavior: smooth;
+  background-color: #fef8ea;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: #000;
+}
+.container {
+  width: 30%;
+  margin: auto;
+  background-color: white;
+  border-radius: 30px;
+  padding-bottom: 10px;
+
+}
+.main {
+  margin-top: 20%;
+}
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* margin-bottom: 15px; */
+}
+.header h1 {
+  color: #fc7a97;
+  margin: 5% 0 0 0;
+  font-family: sans-serif;
+  font-size: 36px;
+}
+.blueHighlight {
+  color: #4488fb;
+}
+.header p {
+  color: #a7a9a8;
+}
+.boxes {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 90%;
+}
+.box {
+  /* height: 40px; */
+  margin: 10px;
+  width: 33%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 10px;
+}
+.red {
+  background-color: #fff2f9;
+  border: 2px solid #a65555;
+}
+.moves {
+  color: #fc7a97;
+  font-size: 20px;
+  font-weight: bold;
+}
+.blue {
+  background-color: #daeaf4;
+  border: 2px solid #4485a3;
+}
+.time {
+  color: #4488fb;
+  font-size: 20px;
+  font-weight: bold;
+}
+.green {
+  background-color: #dcf2e8;
+  border: 2px solid #3e9825;
+}
+.pairs {
+  color: #4dbc81;
+  font-size: 20px;
+  font-weight: bold;
+}
+.box p {
+  font-size: 12px;
+  color: #666666;
+  padding: 3px;
+}
+.body {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: center;
+  margin: 0 5% 5% 5%;
+}
+.img {
+  width: 25%;
+  padding: 5px;
+}
+.img:hover img {
+  box-shadow: 0px 0px 3px #d91818;
+}
+.img img {
+  width: 100%;
+  border-radius: 15%;
+  box-shadow: 2px 2px 0px #256c98;
+}
+.btn {
+  margin-top: 3%;
+  padding: 2% 5%;
+  background-color: #fc7a97;
+  color: #fff;
+  border-radius: 20px;
+  box-shadow: 0px 4px 0 #d4667e;
+}
+.footer {
+  width: 90%;
+  margin: 40px 0 ;
+  margin: auto;
+  padding: 10px;
+  background-color: #fefadd;
+  border: 2px dotted #d2c552;
+  border-radius: 10px;
+}
+.footer h2 {
+  color: #d2c552;
+  margin-bottom: 2px;
+  font-size: 20px;
+}
+.footer li {
+  margin-left: 30px;
+  font-size: 14px;
+  color: #5c5c5c;
+}
